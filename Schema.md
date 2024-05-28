@@ -1,4 +1,4 @@
-## `users`
+![Schema](https://github.com/ErikHervall11/CocktailsSearch/blob/main/react-vite/public/Cocktail%20Search.png)## `users`
 
 | column name      | data type | details                    |
 |------------------|-----------|----------------------------|
