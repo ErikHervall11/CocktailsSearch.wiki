@@ -7,15 +7,15 @@
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 
 When I'm on the /signup page:
-- I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+- I would like to be able to enter my email, and preferred password on a clearly laid out form.
 - I would like the website to log me in upon successful completion of the sign-up form.
 
-So that I can seamlessly access the site's functionality.
+- So that I can seamlessly access the site's functionality.
 
 When I enter invalid data on the sign-up form:
 - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 
-So that I can try again without needing to refill forms I entered valid data into.
+- So that I can try again without needing to refill forms I entered valid data into.
 
 **Log in**
 
@@ -25,7 +25,7 @@ When I'm on the /login page:
 - I would like to be able to enter my email and password on a clearly laid out form.
 - I would like the website to log me in upon successful completion of the log-in form.
 
-So that I can seamlessly access the site's functionality.
+- So that I can seamlessly access the site's functionality.
 
 When I enter invalid data on the log-in form:
 - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -46,9 +46,45 @@ So that I can test the site's features and functionality without needing to stop
 As a logged-in user, I want to log out via an easy to find log out button on the navigation bar.
 
 While on any page of the site:
-- I can log out of my account and be redirected to a page displaying recent cocktails.
+- I can log out of my account and be redirected to the home page
 
 So that I can easily log out to keep my information secure.
+
+**Favorite Cocktails**
+
+As a logged-in user, I want to be able to favorite a cocktail.
+
+When I'm on the /cocktails/:id page:
+- I can click a "Favorite" button to add the cocktail to my list of favorites.
+
+So that I can easily find and enjoy my favorite cocktail recipes later.
+
+**Remove Favorite Cocktails**
+
+As a logged-in user, I want to be able to remove a cocktail from my favorites.
+
+When I'm on the /cocktails/:id page or my profile page:
+- I can click a "Remove Favorite" button to remove the cocktail from my list of favorites.
+
+So that I can manage my list of favorite cocktail recipes.
+
+**View Favorite Cocktails**
+
+As a logged-in user, I want to be able to view cocktails from my favorites on the /cocktails/:id page.
+
+When I'm on the /cocktails/:id page or my profile page:
+- I can view the cocktails from my list of favorites.
+
+So that I can view my list of favorite cocktail recipes.
+
+**Add Cocktails to Profile**
+
+As a logged-in user, I want my created cocktails to be listed on my profile.
+
+When I'm on my profile page:
+- I can see a list of cocktails I have created.
+
+So that I can easily manage and showcase my cocktail recipes.
 
 #### Cocktails
 
@@ -56,26 +92,26 @@ So that I can easily log out to keep my information secure.
 
 As a logged-in user, I want to be able to post new cocktails.
 
-When I'm on the /new-cocktail page:
-- I can write and submit a new cocktail, including its name, description, instructions, image URL, and ingredients.
+When I'm on the /create-cocktail page:
+- I can submit a new cocktail, including its name, description, instructions, image URL, ingredients, amount, and unit.
 
 So that I can share my cocktail recipes with other users.
 
 **Viewing Cocktails**
 
-As a logged-in or logged-out user, I want to be able to view a selection of the most recent cocktails.
+As a logged-in or logged-out user, I want to be able to view a selection of cocktails.
 
 When I'm on the /cocktails page:
-- I can view the ten most recently posted cocktails.
+- I can view the most recently posted cocktails.
 
-So that I can discover new cocktail recipes.
+- So that I can discover new cocktail recipes.
 
 As a logged-in or logged-out user, I want to be able to view a specific cocktail and its details.
 
 When I'm on the /cocktails/:id page:
-- I can view the content of the cocktail, including its name, description, instructions, image, and ingredients.
+- I can view the content of the cocktail, including its name, description, instructions, image, and ingredients/recipe.
 
-So that I can learn how to make the cocktail.
+- So that I can learn how to make the cocktail.
 
 **Updating Cocktails**
 
@@ -84,7 +120,7 @@ As a logged-in user, I want to be able to edit my cocktails by clicking an Edit 
 When I'm on the /cocktails, /cocktails/:id, or /users/:id/cocktails pages:
 - I can click "Edit" to make permanent changes to cocktails I have posted.
 
-So that I can fix any errors I make in my cocktail recipes.
+- So that I can fix any errors I make in my cocktail recipes.
 
 **Deleting Cocktails**
 
@@ -93,7 +129,7 @@ As a logged-in user, I want to be able to delete my cocktails by clicking a Dele
 When I'm on the /cocktails, /cocktails/:id, or /users/:id/cocktails pages:
 - I can click "Delete" to permanently delete a cocktail I have posted.
 
-So that when I realize I shouldn't have publicly posted a recipe, I can easily remove it.
+- So that when I want to remove my cocktail recipe, I can easily remove it.
 
 #### Comments
 
@@ -102,19 +138,19 @@ So that when I realize I shouldn't have publicly posted a recipe, I can easily r
 As a logged-in user, I want to be able to post new comments on cocktails.
 
 When I'm on the /cocktails/:id page:
-- I should be able to click on the "create comment" button.
+- I should be able to click on the "comment" button.
 - I can write and submit a new comment on a cocktail.
 
-So that I can share my thoughts about that cocktail.
+- So that I can share my thoughts about that cocktail.
 
 **Viewing Comments**
 
 As a logged-in or logged-out user, I want to be able to view a selection of the most recent comments on a cocktail.
 
 When I'm on the /cocktails/:id page:
-- I can view the ten most recently posted comments.
+- I can view the posted comments.
 
-So that I can read and interact with the thoughts of other users.
+- So that I can read and interact with the thoughts of other users.
 
 **Updating Comments**
 
@@ -123,7 +159,7 @@ As a logged-in user, I want to be able to edit my comments by clicking an Edit b
 When I'm on the /cocktails/:id page:
 - I can click "Edit" to make permanent changes to comments that I have posted.
 
-So that I can fix any errors I make in my comments.
+- So that I can fix any errors I make in my comments.
 
 **Deleting Comments**
 
@@ -132,4 +168,4 @@ As a logged-in user, I want to be able to delete my comments by clicking a Delet
 When I'm on the /cocktails/:id page:
 - I can click "Delete" to permanently delete a comment I have posted.
 
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+- So that when I realize I shouldn't have publicly said something, I can easily remove it.
