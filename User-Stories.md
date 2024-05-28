@@ -30,7 +30,7 @@ When I'm on the /login page:
 When I enter invalid data on the log-in form:
 - I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 
-So that I can try again without needing to refill forms I entered valid data into.
+- So that I can try again without needing to refill forms I entered valid data into.
 
 **Demo User**
 
@@ -48,7 +48,7 @@ As a logged-in user, I want to log out via an easy to find log out button on the
 While on any page of the site:
 - I can log out of my account and be redirected to the home page
 
-So that I can easily log out to keep my information secure.
+- So that I can easily log out to keep my information secure.
 
 **Favorite Cocktails**
 
@@ -57,7 +57,7 @@ As a logged-in user, I want to be able to favorite a cocktail.
 When I'm on the /cocktails/:id page:
 - I can click a "Favorite" button to add the cocktail to my list of favorites.
 
-So that I can easily find and enjoy my favorite cocktail recipes later.
+- So that I can easily find and enjoy my favorite cocktail recipes later.
 
 **Remove Favorite Cocktails**
 
@@ -66,7 +66,7 @@ As a logged-in user, I want to be able to remove a cocktail from my favorites.
 When I'm on the /cocktails/:id page or my profile page:
 - I can click a "Remove Favorite" button to remove the cocktail from my list of favorites.
 
-So that I can manage my list of favorite cocktail recipes.
+- So that I can manage my list of favorite cocktail recipes.
 
 **View Favorite Cocktails**
 
@@ -75,7 +75,7 @@ As a logged-in user, I want to be able to view cocktails from my favorites on th
 When I'm on the /cocktails/:id page or my profile page:
 - I can view the cocktails from my list of favorites.
 
-So that I can view my list of favorite cocktail recipes.
+- So that I can view my list of favorite cocktail recipes.
 
 **Add Cocktails to Profile**
 
@@ -84,7 +84,7 @@ As a logged-in user, I want my created cocktails to be listed on my profile.
 When I'm on my profile page:
 - I can see a list of cocktails I have created.
 
-So that I can easily manage and showcase my cocktail recipes.
+- So that I can easily manage and showcase my cocktail recipes.
 
 #### Cocktails
 
@@ -95,7 +95,7 @@ As a logged-in user, I want to be able to post new cocktails.
 When I'm on the /create-cocktail page:
 - I can submit a new cocktail, including its name, description, instructions, image URL, ingredients, amount, and unit.
 
-So that I can share my cocktail recipes with other users.
+- So that I can share my cocktail recipes with other users.
 
 **Viewing Cocktails**
 
