@@ -4,6 +4,8 @@
 
 ### Cocktail Search has one type of user account. Users can create profiles to save their favorite cocktails, manage ingredients, and share their recipes with the community.
 
+# User Full CRUD:
+
 ## 1. New user creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
@@ -13,11 +15,15 @@
 * Logged out users are directed to the landing page.
 * Signup info for users: email, username, password, and profile image URL.
 
+# Favorites Partial CRUD:
+
 ## 2. Favorite Cocktails
 
 * Logged in users can add cocktails to their list of favorites.
 * Logged in users can remove cocktails from their list of favorites.
 * Users can view their favorite cocktails on their profile page.
+
+# Cocktail Full CRUD:
 
 ## 3. Create Cocktails
 
@@ -43,6 +49,8 @@
 * Users can click "Delete" to permanently delete a cocktail they have posted.
 * Deleting can be done on the /cocktails, /cocktails/:id, or /users/:id/cocktails pages.
 
+#Full Comment CRUD:
+
 ## 7. Comments
 
 * Logged in users can post new comments on cocktails.
@@ -53,7 +61,7 @@
 
 ## Bonus Features
 
-* **Search for Cocktails by Name or Ingredient**
+* **Search for Cocktails by Name or Ingredient** (already have it working mostly)
   - Users can search for cocktails by entering a name or ingredient.
   - Search results display matching cocktails, allowing users to discover new recipes.
 
