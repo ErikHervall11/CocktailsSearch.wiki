@@ -51,33 +51,6 @@ While on any page of the site:
 
 - So that I can easily log out to keep my information secure.
 
-# Favorite Cocktails
-
-As a logged-in user, I want to be able to favorite a cocktail.
-
-When I'm on the /cocktails/:id page:
-- I can click a "Favorite" button to add the cocktail to my list of favorites.
-
-- So that I can easily find and enjoy my favorite cocktail recipes later.
-
-## Remove Favorite Cocktails
-
-As a logged-in user, I want to be able to remove a cocktail from my favorites.
-
-When I'm on the /cocktails/:id page or my profile page:
-- I can click a "Remove Favorite" button to remove the cocktail from my list of favorites.
-
-- So that I can manage my list of favorite cocktail recipes.
-
-## View Favorite Cocktails
-
-As a logged-in user, I want to be able to view cocktails from my favorites on the /cocktails/:id page.
-
-When I'm on the /cocktails/:id page or my profile page:
-- I can view the cocktails from my list of favorites.
-
-- So that I can view my list of favorite cocktail recipes.
-
 # Cocktails
 
 ## Add Cocktails to Profile
@@ -170,3 +143,30 @@ When I'm on the /cocktails/:id page:
 - I can click "Delete" to permanently delete a comment I have posted.
 
 - So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+# Favorite Cocktails
+
+As a logged-in user, I want to be able to favorite a cocktail.
+
+When I'm on the /cocktails/:id page:
+- I can click a "Favorite" button to add the cocktail to my list of favorites.
+
+- So that I can easily find and enjoy my favorite cocktail recipes later.
+
+## Remove Favorite Cocktails
+
+As a logged-in user, I want to be able to remove a cocktail from my favorites.
+
+When I'm on the /cocktails/:id page or my profile page:
+- I can click a "Remove Favorite" button to remove the cocktail from my list of favorites.
+
+- So that I can manage my list of favorite cocktail recipes.
+
+## View Favorite Cocktails
+
+As a logged-in user, I want to be able to view cocktails from my favorites on the /cocktails/:id page.
+
+When I'm on the /cocktails/:id page or my profile page:
+- I can view the cocktails from my list of favorites.
+
+- So that I can view my list of favorite cocktail recipes.
