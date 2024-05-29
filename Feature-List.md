@@ -15,50 +15,35 @@
 * Logged out users are directed to the landing page.
 * Signup info for users: email, username, password, and profile image URL.
 
-# Favorites Partial CRUD:
+# 2. Cocktail Full CRUD:
 
-## 2. Favorite Cocktails
-
-* Logged in users can add cocktails to their list of favorites.
-* Logged in users can remove cocktails from their list of favorites.
-* Users can view their favorite cocktails on their profile page.
-
-# Search Partial CRUD:
-
-## 2. Search Cocktails
-
-* Logged in users can search a cocktail api by name or ingredient.
-* Users can view the search page results based on input.
-
-# Cocktail Full CRUD:
-
-## 3. Create Cocktails
+## Create Cocktails
 
 * Logged in users can post new cocktails.
 * Users can submit a new cocktail, including its name, description, instructions, image URL, ingredients, amount, and unit.
 * Created cocktails are listed on the user's profile page.
 
-## 4. Viewing Cocktails
+## Viewing Cocktails
 
 * Logged in or logged-out users can view a selection of the most recently posted cocktails.
 * Users can view the ten most recently posted cocktails on the /cocktails page.
 * Users can view the content of a specific cocktail, including its name, description, instructions, image, and ingredients/recipe on the /cocktails/:id page.
 
-## 5. Updating Cocktails
+## Updating Cocktails
 
 * Logged in users can edit their cocktails.
 * Users can click "Edit" to make permanent changes to cocktails they have posted.
 * Editing can be done on the /cocktails, /cocktails/:id, or /users/:id/cocktails pages.
 
-## 6. Deleting Cocktails
+## Deleting Cocktails
 
 * Logged in users can delete their cocktails.
 * Users can click "Delete" to permanently delete a cocktail they have posted.
 * Deleting can be done on the /cocktails, /cocktails/:id, or /users/:id/cocktails pages.
 
-#Full Comment CRUD:
+# 3. Full Comment CRUD:
 
-## 7. Comments
+## Comments
 
 * Logged in users can post new comments on cocktails.
 * Users can click on the "comment" button on the /cocktails/:id page to write and submit a new comment.
@@ -66,11 +51,22 @@
 * Logged in users can edit their comments by clicking an Edit button associated with the comment on the /cocktails/:id page.
 * Logged in users can delete their comments by clicking a Delete button associated with the comment on the /cocktails/:id page.
 
-## Bonus Features
+# 4. Favorites Partial CRUD:
 
-* **Search for Cocktails by Name or Ingredient** (already have it working mostly)
-  - Users can search for cocktails by entering a name or ingredient.
-  - Search results display matching cocktails, allowing users to discover new recipes.
+## Favorite Cocktails
+
+* Logged in users can add cocktails to their list of favorites.
+* Logged in users can remove cocktails from their list of favorites.
+* Users can view their favorite cocktails on their profile page.
+
+# 5. Search Partial CRUD:
+
+## Search Cocktails
+
+* Logged in users can search a cocktail api by name or ingredient.
+* Users can view the search page results based on input.
+
+## Bonus Features
 
 * **Store Ingredients on User Profile**
   - Logged in users can add ingredients to their personal inventory on their profile page.
