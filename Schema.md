@@ -1,5 +1,9 @@
 ![Schema](https://github.com/ErikHervall11/CocktailsSearch/blob/dev/react-vite/public/Cocktail%20Search%20Updated.png)
 
+Here's the updated table schema reflecting the changes to the `users` table, including the new fields for `first_name` and `last_name`:
+
+## `users`
+
 | column name      | data type | details                    |
 |------------------|-----------|----------------------------|
 | id               | integer   | not null, primary key, autoincrement |
@@ -7,6 +11,8 @@
 | email            | string    | not null, unique           |
 | hashed_password  | string    | not null                   |
 | profile_image    | string    |                            |
+| first_name       | string    |                            |
+| last_name        | string    |                            |
 | created_at       | datetime  | not null, default: `now()` |
 | updated_at       | datetime  | not null, default: `now()` |
 
