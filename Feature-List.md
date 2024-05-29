@@ -6,7 +6,7 @@
 
 # User Full CRUD:
 
-## 1. New user creation, log in, log out, and guest/demo login
+## New user creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
@@ -15,7 +15,7 @@
 * Logged out users are directed to the landing page.
 * Signup info for users: email, username, password, and profile image URL.
 
-# 2. Cocktail Full CRUD:
+# 1. Cocktail Full CRUD:
 
 ## Create Cocktails
 
@@ -41,7 +41,7 @@
 * Users can click "Delete" to permanently delete a cocktail they have posted.
 * Deleting can be done on the /cocktails, /cocktails/:id, or /users/:id/cocktails pages.
 
-# 3. Full Comment CRUD:
+# 2. Full Comment CRUD:
 
 ## Comments
 
@@ -51,7 +51,7 @@
 * Logged in users can edit their comments by clicking an Edit button associated with the comment on the /cocktails/:id page.
 * Logged in users can delete their comments by clicking a Delete button associated with the comment on the /cocktails/:id page.
 
-# 4. Favorites Partial CRUD:
+# 3. Favorites Partial CRUD:
 
 ## Favorite Cocktails
 
@@ -59,7 +59,7 @@
 * Logged in users can remove cocktails from their list of favorites.
 * Users can view their favorite cocktails on their profile page.
 
-# 5. Search Partial CRUD:
+# 4. Search Partial CRUD:
 
 ## Search Cocktails
 
