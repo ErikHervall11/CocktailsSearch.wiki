@@ -23,6 +23,13 @@
 * Logged in users can remove cocktails from their list of favorites.
 * Users can view their favorite cocktails on their profile page.
 
+# Search Partial CRUD:
+
+## 2. Search Cocktails
+
+* Logged in users can search a cocktail api by name or ingredient.
+* Users can view the search page results based on input.
+
 # Cocktail Full CRUD:
 
 ## 3. Create Cocktails
