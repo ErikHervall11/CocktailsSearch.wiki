@@ -1,6 +1,6 @@
 # Cocktail Search Feature List
 
-## Our project, Cocktail Search, is a platform where users can create, share, and discover cocktail recipes. Users can save their favorite cocktails and manage their personal ingredient inventory to see what cocktails they can make.
+## My project, Cocktail Collective, is a platform where users can create, share, and discover cocktail recipes. Users can save their favorite cocktails and manage their personal ingredient inventory to see what cocktails they can make.
 
 ### Cocktail Search has one type of user account. Users can create profiles to save their favorite cocktails, manage ingredients, and share their recipes with the community.
 
