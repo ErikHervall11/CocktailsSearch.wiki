@@ -143,6 +143,8 @@ When I'm on the /cocktails/:id page:
 
 - So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
+*** Bonus
+
 # Favorite Cocktails
 
 As a logged-in user, I want to be able to favorite a cocktail.
