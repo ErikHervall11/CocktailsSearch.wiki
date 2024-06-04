@@ -53,6 +53,15 @@ Here's the updated feature list to include the Full CRUD for ingredients as the 
 * Logged in users can edit their comments by clicking an Edit button associated with the comment on the /cocktails/:id page.
 * Logged in users can delete their comments by clicking a Delete button associated with the comment on the /cocktails/:id page.
 
+# 3. Search Partial CRUD:
+
+## Search Cocktails
+
+* Logged in users can search a cocktail api by name or ingredient.
+* Users can view the search page results based on input.
+
+## Bonus Features
+
 # 3. Favorites Partial CRD:
 
 ## Favorite Cocktails
@@ -85,15 +94,6 @@ Here's the updated feature list to include the Full CRUD for ingredients as the 
 * Logged in users can delete their ingredients.
 * Users can click "Delete" to permanently delete an ingredient they have posted.
 * Deleting can be done on the /ingredients, /ingredients/:id, or /users/:id/ingredients pages.
-
-# 5. Search Partial CRUD:
-
-## Search Cocktails
-
-* Logged in users can search a cocktail api by name or ingredient.
-* Users can view the search page results based on input.
-
-## Bonus Features
 
 * **Store Ingredients on User Profile**
   - Logged in users can add ingredients to their personal inventory on their profile page.
