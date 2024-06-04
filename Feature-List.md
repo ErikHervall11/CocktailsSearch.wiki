@@ -62,7 +62,7 @@ Here's the updated feature list to include the Full CRUD for ingredients as the 
 
 ## Bonus Features
 
-# 3. Favorites Partial CRD:
+# Favorites Partial CRD:
 
 ## Favorite Cocktails
 
@@ -70,7 +70,7 @@ Here's the updated feature list to include the Full CRUD for ingredients as the 
 * Logged in users can remove cocktails from their list of favorites.
 * Users can view their favorite cocktails on their profile page.
 
-# 4. Ingredient Full CRUD:
+# Ingredient Full CRUD:
 
 ## Create Ingredients
 
