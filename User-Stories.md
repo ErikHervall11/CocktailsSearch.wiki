@@ -143,7 +143,7 @@ When I'm on the /cocktails/:id page:
 
 - So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-*** Bonus
+# Bonus ***
 
 # Favorite Cocktails
 
